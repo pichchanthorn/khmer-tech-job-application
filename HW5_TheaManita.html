@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Job Application Form for Khmer Tech Solutions">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application | Khmer Tech Solutions</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Khmer Tech Solutions</h1>
+    <p><i>ដំណោះស្រាយឌីជីថលសម្រាប់អនាគត</i></p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="jobs.html">Jobs</a>
+    <a href="#">Contact</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>ទម្រង់ដាក់ពាក្យចូលបម្រើការងារ</h2>
+        <p>សូមបំពេញព័ត៌មានខាងក្រោមឲ្យបានត្រឹមត្រូវ និងពេញលេញ។</p>
+    </section>
+
+    <form id="jobForm">
+
+        <fieldset>
+            <legend>១. ព័ត៌មានផ្ទាល់ខ្លួន</legend>
+
+            <label>គោតនាម-នាម</label>
+            <input type="text" id="fullname" required>
+
+            <label>អ៊ីមែល</label>
+            <input type="email" id="email" required>
+
+            <label>លេខទូរស័ព្ទ</label>
+            <input type="tel" id="phone" required>
+
+            <label>ថ្ងៃខែឆ្នាំកំណើត</label>
+            <input type="date" id="dob" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>២. ព័ត៌មានការងារ</legend>
+
+            <label>តួនាទីដែលចង់ដាក់ពាក្យ</label>
+            <select id="position" required>
+                <option value="">-- ជ្រើសរើស --</option>
+                <option>Web Developer</option>
+                <option>Mobile App Developer</option>
+                <option>Graphic Designer</option>
+            </select>
+
+            <p>ប្រភេទការងារ</p>
+            <label><input type="radio" name="jobType" value="Full-time" required> Full-time</label>
+            <label><input type="radio" name="jobType" value="Part-time"> Part-time</label>
+
+            <p>ជំនាញបច្ចេកទេស</p>
+            <label><input type="checkbox"> HTML</label>
+            <label><input type="checkbox"> CSS</label>
+            <label><input type="checkbox"> JavaScript</label>
+            <label><input type="checkbox"> Python</label>
+
+            <label>Upload CV (PDF)</label>
+            <input type="file" required>
+
+            <label>មូលហេតុដែលយើងត្រូវរើសអ្នក</label>
+            <textarea rows="4" required></textarea>
+        </fieldset>
+
+        <div class="buttons">
+            <button type="submit">Submit Application</button>
+            <button type="reset">Clear Form</button>
+        </div>
+
+    </form>
+
+</main>
+
+<footer>
+    <p>
+        &copy; 2024 Khmer Tech Solutions |
+        <a href="https://www.facebook.com/juu.txa.925" target="_blank">Thea Manita - Facebook</a>
+    </p>
+</footer>
+
+<!-- External JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
